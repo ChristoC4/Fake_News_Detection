@@ -1,10 +1,10 @@
-# 📰 Fake News Detection System
+# Fake News Detection System
 
 A machine learning-based Natural Language Processing (NLP) project that classifies news articles as **Fake** or **Real** using deep learning techniques. This project demonstrates an end-to-end ML pipeline, from data preprocessing to model evaluation and prediction.
 
 ---
 
-## 🚀 Overview
+## Overview
 
 With the rapid spread of misinformation online, detecting fake news has become a critical challenge. This project uses NLP and neural networks to automatically classify news articles based on their content.
 
@@ -12,7 +12,7 @@ The model is trained on a large real-world dataset and achieves strong performan
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **Dataset:** ISOT Fake and Real News Dataset  
 - **Size:** ~44,000 news articles  
@@ -23,7 +23,7 @@ The dataset contains labelled news articles used to train and evaluate the class
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Programming Language:** Python  
 - **Libraries & Frameworks:**  
@@ -38,7 +38,7 @@ The dataset contains labelled news articles used to train and evaluate the class
 
 ---
 
-## ⚙️ Features
+## Features
 
 - End-to-end NLP pipeline  
 - Text preprocessing and feature extraction  
@@ -49,13 +49,13 @@ The dataset contains labelled news articles used to train and evaluate the class
 
 ---
 
-## 🧠 Model Details
+## Model Details
 
 - **Architecture:** Feedforward Neural Network  
 - **Input:** Processed text embeddings  
 - **Output:** Binary classification (Fake / Real)  
 
-### 📈 Performance:
+### Performance:
 - **Accuracy:** 99%  
 - **F1 Score:** 0.99
 
@@ -63,7 +63,7 @@ These results indicate balanced performance across both classes.
 
 ---
 
-## 🔄 Workflow
+## Workflow
 
 1. Data loading and cleaning  
 2. Text preprocessing (tokenisation, normalization)  
@@ -74,7 +74,7 @@ These results indicate balanced performance across both classes.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository:
 ```bash
